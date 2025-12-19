@@ -1,0 +1,2 @@
+* * * * * root /opt/venv/bin/python /app/cron/cron_script.py >> /cron/last_code.txt 2>&1
+[EMPTY LINE HERE]

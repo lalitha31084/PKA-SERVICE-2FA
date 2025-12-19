@@ -1,0 +1,14 @@
+services:
+  app:
+    build: .
+    container_name: pka-service-2fa-app-1
+    ports:
+      - "8081:8080"
+    volumes:
+      - seed-data:/data
+      - cron-logs:/cron
+    restart: always
+
+volumes:
+  seed-data:
+  cron-logs:
